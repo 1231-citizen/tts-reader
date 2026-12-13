@@ -1,0 +1,32 @@
+{
+  "model": "qwen-audio-3.1-tts-plus",
+  "rate": 1.0,
+  "protocol": "dashscope",
+  "ui": {
+    "voiceId": "",
+    "voiceModel": "qwen-audio-3.1-tts-plus",
+    "instruction": "",
+    "limit": 120,
+    "playbackRate": 1,
+    "instructions": [
+      {
+        "name": "平读",
+        "text": ""
+      },
+      {
+        "name": "气声",
+        "text": "用气声轻声细语，带颤音，语速偏慢，像在耳边低语。"
+      },
+      {
+        "name": "欢快",
+        "text": "语调轻快上扬，节奏明快，情绪明亮。"
+      },
+      {
+        "name": "庄重",
+        "text": "声音沉稳有力，语速适中，庄重克制。"
+      }
+    ],
+    "wholeMode": false
+  },
+  "openaiEndpoint": "http://127.0.0.1:8000/v1/audio/speech"
+}

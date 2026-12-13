@@ -1,0 +1,14 @@
+{
+  "示例音色A": {
+    "file": "sample-voice-a.wav",
+    "transcript": "",
+    "language": "zh",
+    "seconds": 10.0
+  },
+  "示例音色B": {
+    "file": "sample-voice-b.wav",
+    "transcript": "",
+    "language": "ja",
+    "seconds": 10.0
+  }
+}
