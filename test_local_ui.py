@@ -97,7 +97,12 @@ def main():
             }""",
             timeout=120000,
         )
-        check("开始播放预生成的音频", True, page.text_content("#status"))
+        after_play = page.text_content("#status")
+        check(
+            "开始播放预生成的音频",
+            any(k in after_play for k in ("第 ", "完成", "失败")),
+            after_play,
+        )
 
         # The history must list the generated segments.
         page.wait_for_selector(".hist-row", timeout=60000)
